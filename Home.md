@@ -1,1 +1,3 @@
-Welcome to the se_ryhmatoo wiki!
+Tere tulemast se_ryhmatoo wikisse!
+
+Pöörame tähelepanu, et informatsioon on kategoriseeritult paremal.
