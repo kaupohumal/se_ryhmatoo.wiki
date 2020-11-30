@@ -1,0 +1,1 @@
+Veebilehe koostamise käigus õppisime kasutama Githubi. Saime teada, kuidas kirjutada htmli, cssi ja javascripti. Õppisime tegema rühmatööd ja otsima internetist vajalikku informatsiooni. 
