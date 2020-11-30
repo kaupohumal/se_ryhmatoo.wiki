@@ -1,0 +1,1 @@
+Veebilehe koostamise juures kõige keerulisemaks kujunes GITi kasutamine, meeskonnatöö koordineerimine ja javascripti integreerimine veebilehte.
